@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Portrait Builder",
+  "description": "An app that uses the Gemini 2.5 Flash Image model to combine two individual photos into a single, realistic portrait, preserving facial features while harmonizing outfits and backgrounds.",
+  "requestFramePermissions": []
+}
